@@ -1,0 +1,9 @@
+Authlib==1.6.0
+dotenv==0.9.9
+fastapi==0.115.13
+gradio==5.34.0
+gradio_client==1.10.3
+python-dotenv==1.1.0
+starlette==0.46.2
+uvicorn==0.34.3
+itsdangerous==2.2.0
